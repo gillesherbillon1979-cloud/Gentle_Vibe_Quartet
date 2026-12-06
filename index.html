@@ -20,6 +20,8 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 .photo{filter:grayscale(1) contrast(1.05);transition:filter .3s ease}
 .photo:hover{filter:none}
 @media (prefers-reduced-motion: reduce){.photo{transition:none}}
+@container cards (max-width: 760px){.cards-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@container cards (max-width: 420px){.cards-grid{grid-template-columns:minmax(0,1fr)!important}}
 </style>
 
 <style>html{background:#0C4A40}</style>
@@ -164,8 +166,8 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 <p style="margin: 0">Doté d’une connaissance intarissable des standards et des albums jazz, Jean a apporté au quartet une stabilité rythmique. Son jeu subtil, son écoute et son adaptation à chaque morceau permettent au quartet de repousser les limites de l’improvisation.</p>
 <p style="margin: 0">Guido Heinen complète l’effectif à la basse électrique, en alternance avec Driss, et apporte au groupe son expérience "brass band" et "New Orleans".</p>
 </div>
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 28px">
-<div style="flex: 1 1 230px; min-width: 0; max-width: 300px; position: relative; aspect-ratio: 377 / 600; container-type: inline-size; background: #F1ECE5; border-radius: 12px; box-shadow: 0 16px 34px rgba(0, 0, 0, 0.45); overflow: hidden">
+<div style="container-type: inline-size; container-name: cards"><div class="cards-grid" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; align-items: start">
+<div style="width: 100%; min-width: 0; max-width: 300px; justify-self: center; position: relative; aspect-ratio: 377 / 600; container-type: inline-size; background: #F1ECE5; border-radius: 12px; box-shadow: 0 16px 34px rgba(0, 0, 0, 0.45); overflow: hidden">
 <div aria-hidden="true" style="position: absolute; inset: 2.4%; border: 1px solid #B8924A; border-radius: 8px"></div>
 <div style="position: absolute; left: 0; top: 0; width: 100%; aspect-ratio: 377 / 520">
 <img class="photo" src="images/390ed8011cad75243b30225c21938471.jpg" alt="Gilles Herbillon jouant du saxophone alto" style="position: absolute; left: 21.5%; top: 15.5%; width: 60.5%; height: 66%; object-fit: cover; object-position: 50% 25%; border-radius: 50% 50% 4px 4px / 24% 24% 4px 4px; box-shadow: 0 0 0 1.2cqw #B8924A, 0 0 0 1.8cqw #F1ECE5, 0 0 0 2.2cqw #8A6A2A">
@@ -179,7 +181,7 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 <div style="font-size: 3.2cqw; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #4B4A42">Sax soprano &amp; alto</div>
 </div>
 </div>
-<div style="flex: 1 1 230px; min-width: 0; max-width: 300px; position: relative; aspect-ratio: 377 / 600; container-type: inline-size; background: #F1ECE5; border-radius: 12px; box-shadow: 0 16px 34px rgba(0, 0, 0, 0.45); overflow: hidden">
+<div style="width: 100%; min-width: 0; max-width: 300px; justify-self: center; position: relative; aspect-ratio: 377 / 600; container-type: inline-size; background: #F1ECE5; border-radius: 12px; box-shadow: 0 16px 34px rgba(0, 0, 0, 0.45); overflow: hidden">
 <div aria-hidden="true" style="position: absolute; inset: 2.4%; border: 1px solid #B8924A; border-radius: 8px"></div>
 <div style="position: absolute; left: 0; top: 0; width: 100%; aspect-ratio: 377 / 520">
 <img class="photo" src="images/fcfc82416e1e0e7f98b4432825de6680.jpg" alt="Driss DeLiège jouant de la basse sur scène" style="position: absolute; left: 21.5%; top: 15.5%; width: 60.5%; height: 66%; object-fit: cover; object-position: 50% 25%; border-radius: 50% 50% 4px 4px / 24% 24% 4px 4px; box-shadow: 0 0 0 1.2cqw #B8924A, 0 0 0 1.8cqw #F1ECE5, 0 0 0 2.2cqw #8A6A2A">
@@ -193,7 +195,7 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 <div style="font-size: 3.2cqw; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #4B4A42">Bass</div>
 </div>
 </div>
-<div style="flex: 1 1 230px; min-width: 0; max-width: 300px; position: relative; aspect-ratio: 377 / 600; container-type: inline-size; background: #F1ECE5; border-radius: 12px; box-shadow: 0 16px 34px rgba(0, 0, 0, 0.45); overflow: hidden">
+<div style="width: 100%; min-width: 0; max-width: 300px; justify-self: center; position: relative; aspect-ratio: 377 / 600; container-type: inline-size; background: #F1ECE5; border-radius: 12px; box-shadow: 0 16px 34px rgba(0, 0, 0, 0.45); overflow: hidden">
 <div aria-hidden="true" style="position: absolute; inset: 2.4%; border: 1px solid #B8924A; border-radius: 8px"></div>
 <div style="position: absolute; left: 0; top: 0; width: 100%; aspect-ratio: 377 / 520">
 <img class="photo" src="images/3e78cbe05e34412ffa59ff96764724ac.jpg" alt="Portrait de Thibault Wautier" style="position: absolute; left: 21.5%; top: 15.5%; width: 60.5%; height: 66%; object-fit: cover; object-position: 50% 25%; border-radius: 50% 50% 4px 4px / 24% 24% 4px 4px; box-shadow: 0 0 0 1.2cqw #B8924A, 0 0 0 1.8cqw #F1ECE5, 0 0 0 2.2cqw #8A6A2A">
@@ -207,7 +209,7 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 <div style="font-size: 3.2cqw; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #4B4A42">Keyboards</div>
 </div>
 </div>
-<div style="flex: 1 1 230px; min-width: 0; max-width: 300px; position: relative; aspect-ratio: 377 / 600; container-type: inline-size; background: #F1ECE5; border-radius: 12px; box-shadow: 0 16px 34px rgba(0, 0, 0, 0.45); overflow: hidden">
+<div style="width: 100%; min-width: 0; max-width: 300px; justify-self: center; position: relative; aspect-ratio: 377 / 600; container-type: inline-size; background: #F1ECE5; border-radius: 12px; box-shadow: 0 16px 34px rgba(0, 0, 0, 0.45); overflow: hidden">
 <div aria-hidden="true" style="position: absolute; inset: 2.4%; border: 1px solid #B8924A; border-radius: 8px"></div>
 <div style="position: absolute; left: 0; top: 0; width: 100%; aspect-ratio: 377 / 520">
 <img class="photo" src="images/d1c0c4fd6469b5bd75ae3c51b35a0c07.jpg" alt="Portrait de Jean Campos, casquette sur la tête" style="position: absolute; left: 21.5%; top: 15.5%; width: 60.5%; height: 66%; object-fit: cover; object-position: 50% 25%; border-radius: 50% 50% 4px 4px / 24% 24% 4px 4px; box-shadow: 0 0 0 1.2cqw #B8924A, 0 0 0 1.8cqw #F1ECE5, 0 0 0 2.2cqw #8A6A2A">
@@ -221,7 +223,7 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 <div style="font-size: 3.2cqw; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #4B4A42">Drums</div>
 </div>
 </div>
-</div>
+</div></div>
 <figure style="margin: 0; display: flex; flex-direction: column; gap: 14px; align-items: center">
 <img src="images/d28ad53de08b3dd4463f829d66cd16f8.jpg" alt="Gilles Herbillon, Driss DeLiège et Thibault Wautier, version trio du quartet, en noir et blanc" style="width: 100%; max-width: 640px; height: auto; border-radius: 12px; border: 1px solid #E8C468; box-shadow: 0 16px 34px rgba(0, 0, 0, 0.45)">
 <figcaption style="color: #E6DDB8; font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; text-align: center">Gentle Vibe version trio · Gilles · Thibault - Driss</figcaption>
