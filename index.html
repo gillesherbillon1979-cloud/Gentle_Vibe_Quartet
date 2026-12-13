@@ -52,6 +52,9 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 .nv{display:inline-block;padding:6px 14px;border:1.5px solid rgba(240,192,64,.4);border-radius:999px;color:#E6DDB8;text-decoration:none;transition:background .15s,color .15s,border-color .15s}
 .nvw:hover .nv{border-color:rgba(240,192,64,.8);background:rgba(240,192,64,.14)}
 .nvw .nv:hover,.nv:focus-visible{background:#F0C040;border-color:#F0C040;color:#14110A}
+@media (max-width:640px){.nvbar{width:100%;flex-wrap:nowrap!important;justify-content:space-between;gap:4px!important;font-size:13px!important}
+.nvbar .nvw{padding:0;margin:0}
+.nvbar .nv{writing-mode:vertical-rl;transform:rotate(180deg);padding:12px 7px;white-space:nowrap;line-height:1.1}}
 </style>
 
 <style>html{background:#0C4A40}</style>
@@ -82,7 +85,7 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 <!-- NAV -->
 <div style="max-width: 1120px; margin: 0 auto; padding: 24px 24px 0; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="#accueil" style="font-family: 'Yellowtail', cursive; font-size: 34px; line-height: 1; color: #F0C040; text-decoration: none">Gentle Vibe</a>
-<div style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; font-weight: 500">
+<div class="nvbar" style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; font-weight: 500">
 <span class="nvw"><a class="nv" href="#quartet">Présentation</a></span>
 <span class="nvw"><a class="nv" href="#mission">Mission</a></span>
 <span class="nvw"><a class="nv" href="#genese">Genèse</a></span>
