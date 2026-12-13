@@ -24,6 +24,29 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 @media (prefers-reduced-motion: reduce){.photo{transition:none}}
 @container cards (max-width: 760px){.cards-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @container cards (max-width: 420px){.cards-grid{grid-template-columns:minmax(0,1fr)!important}}
+
+.rt{position:relative;perspective:1400px;min-width:0;display:flex;aspect-ratio:7/3.1;container-type:inline-size;width:100%;max-width:640px}
+.rt>input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;z-index:3}
+.rt>input:checked{pointer-events:none}
+.rt-in{flex:1;min-width:0;display:grid;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.4,.2,.2,1)}
+.rt>input:checked+.rt-in{transform:rotateY(180deg)}
+.rt>input:focus-visible+.rt-in{outline:2px solid #FFE08A;outline-offset:5px;border-radius:16px}
+.rt-f{grid-area:1/1;position:relative;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:3.4cqw;box-sizing:border-box;background:#F1ECE5;box-shadow:0 14px 28px rgba(0,0,0,.45);min-height:0;overflow:hidden}
+.rt-f::before{content:"";position:absolute;inset:2.2%;border:1px solid #B8924A;border-radius:2.4cqw;pointer-events:none;z-index:2}
+.rt-front{transform:rotateY(180deg);color:#1B1B1B;cursor:pointer;display:flex;align-items:center;padding:5cqw 7cqw}
+.rt-front p{margin:0;font-size:3.4cqw;line-height:1.5;color:#2A2A26}
+.rt-back{padding:3cqw;display:flex}
+.rt:hover .rt-back{box-shadow:0 0 0 3px #F0C040,0 0 20px rgba(240,192,64,.55)}
+.rt-bin{flex:1;border-radius:1.6cqw;border:1px solid #B8924A;background-color:#8E1F27;background-image:repeating-linear-gradient(45deg,rgba(241,236,229,.2) 0 2px,transparent 2px 3.4cqw),repeating-linear-gradient(-45deg,rgba(241,236,229,.2) 0 2px,transparent 2px 3.4cqw);display:flex;align-items:center;justify-content:center;padding:2cqw}
+.rt-suit{position:absolute;width:7cqw;z-index:1;pointer-events:none;filter:drop-shadow(0 0 .8cqw #F1ECE5) drop-shadow(0 0 .8cqw #F1ECE5)}
+.rt-suit svg{display:block;width:100%;height:auto;overflow:visible}
+.rt-suit.tr{right:6%;top:7%}
+.rt-suit.bl{left:6%;bottom:7%;transform:rotate(180deg)}
+.rt-med{box-sizing:border-box;width:62%;background:#0C4A40;border:2px solid #F0C040;border-radius:50% / 34%;padding:3.4cqw 3cqw 3cqw;display:flex;flex-direction:column;align-items:center;gap:1.2cqw;text-align:center;box-shadow:0 0 0 4px #8E1F27,0 0 0 5px #F0C040}
+.rt-med svg{display:block;width:7cqw;height:auto}
+.rt-med b{font-family:'Playfair Display',Georgia,serif;font-weight:800;font-size:5cqw;line-height:1.15;color:#F8F2E4}
+.rt-med i{font-style:normal;font-size:2.2cqw;letter-spacing:.16em;text-transform:uppercase;color:#E8C468}
+@media (prefers-reduced-motion: reduce){.rt-in{transition:none}}
 </style>
 
 <style>html{background:#0C4A40}</style>
@@ -133,7 +156,7 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 <span style="padding: 6px 14px; border: 1.5px solid rgba(240, 192, 64, 0.4); border-radius: 999px; font-size: 14px; font-weight: 500; color: #E6DDB8">Église ou collégiale</span>
 <span style="padding: 6px 14px; border: 1.5px solid rgba(240, 192, 64, 0.4); border-radius: 999px; font-size: 14px; font-weight: 500; color: #E6DDB8">Cocktail</span>
 </div>
-<p style="margin: 0; padding: 20px 24px; background: #F8F2E4; color: #1B1B1B; border-radius: 14px; box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35)"><u>Répétition Test</u> : le quartet est disposé à effectuer une courte prestation en amont de l’événement pour rencontrer l’organisateur, et valider que l'univers musical proposé correspond à ses attentes.</p>
+<div class="rt"><input type="checkbox" id="rtcard" aria-label="Retourner la carte Répétition Test"><div class="rt-in"><div class="rt-f rt-back"><div class="rt-bin"><div class="rt-med"><svg viewBox="-9 -4 118 124" aria-hidden="true"><path d="M50,2 C58,24 94,44 94,70 C94,90 70,96 58,82 C58,96 62,106 72,116 L28,116 C38,106 42,96 42,82 C30,96 6,90 6,70 C6,44 42,24 50,2 Z" fill="#F1ECE5" stroke="#F0C040" stroke-width="3.5" stroke-linejoin="miter"></path></svg><b>Répétition Test</b><i>Retourner la carte</i></div></div><div class="rt-suit tr"><svg viewBox="-9 -4 118 124" aria-hidden="true"><path d="M50,2 C58,24 94,44 94,70 C94,90 70,96 58,82 C58,96 62,106 72,116 L28,116 C38,106 42,96 42,82 C30,96 6,90 6,70 C6,44 42,24 50,2 Z" fill="#14110A" stroke="#F0C040" stroke-width="3.5" stroke-linejoin="miter"></path></svg></div><div class="rt-suit bl"><svg viewBox="-9 -4 118 124" aria-hidden="true"><path d="M50,2 C58,24 94,44 94,70 C94,90 70,96 58,82 C58,96 62,106 72,116 L28,116 C38,106 42,96 42,82 C30,96 6,90 6,70 C6,44 42,24 50,2 Z" fill="#14110A" stroke="#F0C040" stroke-width="3.5" stroke-linejoin="miter"></path></svg></div></div><label for="rtcard" class="rt-f rt-front"><p><u>Répétition Test</u> : le quartet est disposé à effectuer une courte prestation en amont de l’événement pour rencontrer l’organisateur, et valider que l'univers musical proposé correspond à ses attentes.</p></label></div></div>
 </div>
 </div>
 </div>
@@ -151,7 +174,7 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 <div style="max-width: 1120px; margin: 0 auto; padding: 88px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 48px">
 <div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: flex-start">
 <div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 10px"><div aria-hidden="true" style="display: flex; gap: 22px; align-items: center"><svg viewBox="-8 -2 116 122" width="56" height="58" style="display: block"><path d="M50,2 C58,24 94,44 94,70 C94,90 70,96 58,82 C58,96 62,106 72,116 L28,116 C38,106 42,96 42,82 C30,96 6,90 6,70 C6,44 42,24 50,2 Z" fill="#14110A" stroke="#F0C040" stroke-width="3.5" stroke-linejoin="miter"/></svg><svg viewBox="-8 -2 116 122" width="56" height="58" style="display: block"><path d="M50,116 C44,96 4,70 4,40 C4,20 22,8 38,14 C46,17 50,24 50,30 C50,24 54,17 62,14 C78,8 96,20 96,40 C96,70 56,96 50,116 Z" fill="#C0392B" stroke="#F0C040" stroke-width="3.5" stroke-linejoin="miter"/></svg><svg viewBox="-8 -2 116 122" width="56" height="58" style="display: block"><path d="M50,0 C58,30 78,46 92,58 C78,70 58,86 50,116 C42,86 22,70 8,58 C22,46 42,30 50,0 Z" fill="#C0392B" stroke="#F0C040" stroke-width="3.5" stroke-linejoin="miter"/></svg><svg viewBox="-8 -2 116 122" width="56" height="58" style="display: block"><path d="M50,4 C66,4 76,16 76,30 C76,38 72,44 66,50 C72,46 78,44 84,44 C98,44 106,56 106,68 C106,82 96,92 82,92 C72,92 64,88 58,80 C58,94 62,106 72,116 L28,116 C38,106 42,94 42,80 C36,88 28,92 18,92 C4,92 -6,82 -6,68 C-6,56 2,44 16,44 C22,44 28,46 34,50 C28,44 24,38 24,30 C24,16 34,4 50,4 Z" fill="#14110A" stroke="#F0C040" stroke-width="3.5" stroke-linejoin="miter"/></svg></div><h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 44px; line-height: 1.05; text-wrap: balance">La main du quartet</h2></div>
-<p style="margin: 0; flex: 2 1 400px; min-width: 0; color: #E6DDB8; max-width: 62ch; font-family: 'Playfair Display', Georgia, serif; font-size: 24px; line-height: 1.35">Rencontre au sommet de 4 musiciens ayant « le groove dans le sang », désireux de faire revivre les plus grands standards et transmettre au public leur passion du Jazz.</p>
+<p style="margin: 0; flex: 2 1 400px; min-width: 0; color: #E6DDB8; max-width: 62ch">Rencontre au sommet de 4 musiciens ayant « le groove dans le sang », désireux de faire revivre les plus grands standards et transmettre au public leur passion du Jazz.</p>
 </div>
 <div style="container-type: inline-size; container-name: cards"><div class="cards-grid" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; align-items: start">
 <div style="width: 100%; min-width: 0; max-width: 300px; justify-self: center; position: relative; aspect-ratio: 377 / 600; container-type: inline-size; background: #F1ECE5; border-radius: 12px; box-shadow: 0 16px 34px rgba(0, 0, 0, 0.45); overflow: hidden">
