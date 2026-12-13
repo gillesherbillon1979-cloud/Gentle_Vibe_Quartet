@@ -46,8 +46,12 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 .rt-med svg{display:block;width:11cqw;height:auto}
 .rt-med b{font-family:'Playfair Display',Georgia,serif;font-weight:800;font-size:8cqw;line-height:1.15;color:#F8F2E4}
 .rt-med i{font-style:normal;font-size:3.4cqw;letter-spacing:.14em;text-transform:uppercase;color:#E8C468}
-.rt-joker{padding:0;background:#F1ECE5 url(images/joker.jpg) center/100% 100% no-repeat}.rt-joker::before{display:none}
+.rt-joker{padding:0;background:#F1ECE5 url(images/joker.jpg?v=4) center/100% 100% no-repeat}.rt-joker::before{display:none}
 @media (prefers-reduced-motion: reduce){.rt-in{transition:none}}
+.nvw{display:inline-block;padding:12px 10px;margin:-12px -10px}
+.nv{display:inline-block;padding:6px 14px;border:1.5px solid transparent;border-radius:999px;color:#E6DDB8;text-decoration:none;transition:background .15s,color .15s,border-color .15s}
+.nvw:hover .nv{border-color:rgba(240,192,64,.55);background:rgba(240,192,64,.14)}
+.nvw .nv:hover,.nv:focus-visible{background:#F0C040;border-color:#F0C040;color:#14110A}
 </style>
 
 <style>html{background:#0C4A40}</style>
@@ -79,12 +83,12 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 <div style="max-width: 1120px; margin: 0 auto; padding: 24px 24px 0; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="#accueil" style="font-family: 'Yellowtail', cursive; font-size: 34px; line-height: 1; color: #F0C040; text-decoration: none">Gentle Vibe</a>
 <div style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 15px; font-weight: 500">
-<a href="#mission" style="color: #E6DDB8; text-decoration: none">Mission</a>
-<a href="#quartet" style="color: #E6DDB8; text-decoration: none">Le quartet</a>
-<a href="#concerts" style="color: #E6DDB8; text-decoration: none">Concerts</a>
-<a href="#ecouter" style="color: #E6DDB8; text-decoration: none">Écouter</a>
-<a href="repertoire.html" style="color: #E6DDB8; text-decoration: none">Répertoire</a>
-<a href="#contact" style="color: #E6DDB8; text-decoration: none">Contact</a>
+<span class="nvw"><a class="nv" href="#mission">Mission</a></span>
+<span class="nvw"><a class="nv" href="#quartet">Présentation</a></span>
+<span class="nvw"><a class="nv" href="#genese">Genèse</a></span>
+<span class="nvw"><a class="nv" href="#contact">Réservation</a></span>
+<span class="nvw"><a class="nv" href="#concerts">Concerts</a></span>
+<span class="nvw"><a class="nv" href="#ecouter">À écouter</a></span>
 </div>
 </div>
 
@@ -127,10 +131,6 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 </div>
 <div style="flex: 1 1 440px; min-width: 0; max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px">
 <div style="font-size: 26px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: #F0C040">Quartet de jazz</div>
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; padding-top: 8px">
-<a href="#concerts" style="display: inline-block; padding: 14px 28px; background: #F0C040; color: #14110A; font-weight: 600; font-size: 16px; text-decoration: none; border-radius: 999px">Prochains concerts</a>
-<a href="#quartet" style="display: inline-block; padding: 12px 26px; border: 2px solid #F8F2E4; color: #F8F2E4; font-weight: 600; font-size: 16px; text-decoration: none; border-radius: 999px">La main du Quartet</a>
-</div>
 </div>
 </div>
 </div>
@@ -149,7 +149,7 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 <p style="margin: 0; color: #E6DDB8">Cette diversité nous permet de nous adapter à différents formats et environnements.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 10px">
 <span style="padding: 6px 14px; border: 1.5px solid rgba(240, 192, 64, 0.4); border-radius: 999px; font-size: 14px; font-weight: 500; color: #E6DDB8">Concerts en salle</span>
-<span style="padding: 6px 14px; border: 1.5px solid rgba(240, 192, 64, 0.4); border-radius: 999px; font-size: 14px; font-weight: 500; color: #E6DDB8">Parc &amp; Châteaux</span>
+<span style="padding: 6px 14px; border: 1.5px solid rgba(240, 192, 64, 0.4); border-radius: 999px; font-size: 14px; font-weight: 500; color: #E6DDB8">Parcs &amp; Châteaux</span>
 <span style="padding: 6px 14px; border: 1.5px solid rgba(240, 192, 64, 0.4); border-radius: 999px; font-size: 14px; font-weight: 500; color: #E6DDB8">Événements culturels</span>
 <span style="padding: 6px 14px; border: 1.5px solid rgba(240, 192, 64, 0.4); border-radius: 999px; font-size: 14px; font-weight: 500; color: #E6DDB8">Dégustations</span>
 <span style="padding: 6px 14px; border: 1.5px solid rgba(240, 192, 64, 0.4); border-radius: 999px; font-size: 14px; font-weight: 500; color: #E6DDB8">Soirées privées</span>
@@ -158,7 +158,7 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 <span style="padding: 6px 14px; border: 1.5px solid rgba(240, 192, 64, 0.4); border-radius: 999px; font-size: 14px; font-weight: 500; color: #E6DDB8">Cocktail</span>
 </div>
 <div class="rt"><input type="checkbox" id="rtcard" aria-label="Retourner la carte Répétition Test"><div class="rt-in"><div class="rt-f rt-back rt-joker" role="img" aria-label="Verso : carte Répétition Test"></div>
- <label for="rtcard" class="rt-f rt-front"><p><u>Répétition Test</u> : le quartet est disposé à effectuer une courte prestation en amont de l’événement pour rencontrer l’organisateur, et valider que l'univers musical proposé correspond à ses attentes.</p></label></div></div>
+ <label for="rtcard" class="rt-f rt-front"><p><u>Répétition Test</u> : Pas de coup de bluff, le quartet est disposé à effectuer une courte prestation en amont de l’événement pour rencontrer l’organisateur, et valider que l'univers musical proposé correspond à ses attentes.</p></label></div></div>
 </div>
 </div>
 </div>
@@ -246,7 +246,7 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 <use href="#rd1x" fill="none" stroke="#8E1F27" stroke-width="30"></use>
 <g fill="#F0C040"><use href="#bcx" width="116" height="122" transform="translate(-40.6 64.4) rotate(-15.1) scale(0.1271) translate(-50 -59)"/><use href="#bdx" width="116" height="122" transform="translate(-9.8 57.2) rotate(-11.7) scale(0.1271) translate(-50 -59)"/><use href="#bhx" width="116" height="122" transform="translate(24.5 51.3) rotate(-8.1) scale(0.1271) translate(-50 -59)"/><use href="#bsx" width="116" height="122" transform="translate(58.5 47.7) rotate(-4.7) scale(0.1271) translate(-50 -59)"/><use href="#bcx" width="116" height="122" transform="translate(92.2 45.9) rotate(-1.6) scale(0.1271) translate(-50 -59)"/><use href="#bdx" width="116" height="122" transform="translate(125.7 45.9) rotate(1.0) scale(0.1271) translate(-50 -59)"/><use href="#bhx" width="116" height="122" transform="translate(159.0 47.2) rotate(3.3) scale(0.1271) translate(-50 -59)"/><use href="#bsx" width="116" height="122" transform="translate(196.0 50.1) rotate(5.3) scale(0.1271) translate(-50 -59)"/><use href="#bcx" width="116" height="122" transform="translate(229.4 53.6) rotate(6.6) scale(0.1271) translate(-50 -59)"/><use href="#bdx" width="116" height="122" transform="translate(262.8 57.8) rotate(7.5) scale(0.1271) translate(-50 -59)"/><use href="#bhx" width="116" height="122" transform="translate(296.3 62.4) rotate(7.9) scale(0.1271) translate(-50 -59)"/><use href="#bsx" width="116" height="122" transform="translate(330.0 67.1) rotate(7.9) scale(0.1271) translate(-50 -59)"/><use href="#bcx" width="116" height="122" transform="translate(364.0 71.7) rotate(7.5) scale(0.1271) translate(-50 -59)"/><use href="#bdx" width="116" height="122" transform="translate(398.4 75.9) rotate(6.6) scale(0.1271) translate(-50 -59)"/><use href="#bhx" width="116" height="122" transform="translate(429.3 79.2) rotate(5.5) scale(0.1271) translate(-50 -59)"/><use href="#bsx" width="116" height="122" transform="translate(464.4 82.1) rotate(3.9) scale(0.1271) translate(-50 -59)"/><use href="#bcx" width="116" height="122" transform="translate(500.1 83.8) rotate(1.9) scale(0.1271) translate(-50 -59)"/><use href="#bdx" width="116" height="122" transform="translate(532.3 84.3) rotate(-0.1) scale(0.1271) translate(-50 -59)"/><use href="#bhx" width="116" height="122" transform="translate(565.1 83.5) rotate(-2.4) scale(0.1271) translate(-50 -59)"/><use href="#bsx" width="116" height="122" transform="translate(602.6 81.0) rotate(-5.2) scale(0.1271) translate(-50 -59)"/><use href="#bcx" width="116" height="122" transform="translate(632.3 77.6) rotate(-7.5) scale(0.1271) translate(-50 -59)"/><use href="#bdx" width="116" height="122" transform="translate(666.8 72.0) rotate(-10.3) scale(0.1271) translate(-50 -59)"/><use href="#bhx" width="116" height="122" transform="translate(702.1 64.5) rotate(-13.3) scale(0.1271) translate(-50 -59)"/><use href="#bsx" width="116" height="122" transform="translate(733.4 56.5) rotate(-14.6) scale(0.1271) translate(-50 -59)"/><use href="#bcx" width="116" height="122" transform="translate(768.8 47.6) rotate(-13.6) scale(0.1271) translate(-50 -59)"/><use href="#bdx" width="116" height="122" transform="translate(799.1 40.6) rotate(-12.7) scale(0.1271) translate(-50 -59)"/><use href="#bhx" width="116" height="122" transform="translate(833.2 33.3) rotate(-11.5) scale(0.1271) translate(-50 -59)"/><use href="#bsx" width="116" height="122" transform="translate(866.7 26.9) rotate(-10.3) scale(0.1271) translate(-50 -59)"/><use href="#bcx" width="116" height="122" transform="translate(899.5 21.3) rotate(-9.1) scale(0.1271) translate(-50 -59)"/><use href="#bdx" width="116" height="122" transform="translate(931.9 16.6) rotate(-7.8) scale(0.1271) translate(-50 -59)"/><use href="#bhx" width="116" height="122" transform="translate(967.7 12.2) rotate(-6.3) scale(0.1271) translate(-50 -59)"/><use href="#bsx" width="116" height="122" transform="translate(1003.0 8.8) rotate(-4.7) scale(0.1271) translate(-50 -59)"/><use href="#bcx" width="116" height="122" transform="translate(1033.9 6.7) rotate(-3.3) scale(0.1271) translate(-50 -59)"/><use href="#bdx" width="116" height="122" transform="translate(1068.4 5.2) rotate(-1.7) scale(0.1271) translate(-50 -59)"/><use href="#bhx" width="116" height="122" transform="translate(1102.4 4.8) rotate(-0.1) scale(0.1271) translate(-50 -59)"/><use href="#bsx" width="116" height="122" transform="translate(1136.2 5.3) rotate(1.6) scale(0.1271) translate(-50 -59)"/><use href="#bcx" width="116" height="122" transform="translate(1169.8 6.8) rotate(3.3) scale(0.1271) translate(-50 -59)"/><use href="#bdx" width="116" height="122" transform="translate(1203.2 9.2) rotate(4.9) scale(0.1271) translate(-50 -59)"/><use href="#bhx" width="116" height="122" transform="translate(1240.3 13.0) rotate(6.7) scale(0.1271) translate(-50 -59)"/><use href="#bsx" width="116" height="122" transform="translate(1273.6 17.4) rotate(8.3) scale(0.1271) translate(-50 -59)"/><use href="#bcx" width="116" height="122" transform="translate(1306.9 22.8) rotate(9.8) scale(0.1271) translate(-50 -59)"/><use href="#bdx" width="116" height="122" transform="translate(1340.4 29.0) rotate(11.2) scale(0.1271) translate(-50 -59)"/><use href="#bhx" width="116" height="122" transform="translate(1374.0 36.2) rotate(12.6) scale(0.1271) translate(-50 -59)"/><use href="#bsx" width="116" height="122" transform="translate(1404.1 43.3) rotate(13.8) scale(0.1271) translate(-50 -59)"/><use href="#bcx" width="116" height="122" transform="translate(1438.3 52.2) rotate(15.0) scale(0.1271) translate(-50 -59)"/><use href="#bdx" width="116" height="122" transform="translate(1472.8 61.9) rotate(16.2) scale(0.1271) translate(-50 -59)"/></g>
 </svg>
-<div style="background: rgba(2, 28, 25, 0.5)">
+<div id="genese" style="background: rgba(2, 28, 25, 0.5)">
 <div style="max-width: 1120px; margin: 0 auto; padding: 88px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 48px">
 <div style="display: flex; flex-direction: column; gap: 24px">
 <div aria-hidden="true" style="display: flex; gap: 22px; align-items: center"><svg viewBox="-8 -2 116 122" width="56" height="58" style="display: block"><path d="M50,2 C58,24 94,44 94,70 C94,90 70,96 58,82 C58,96 62,106 72,116 L28,116 C38,106 42,96 42,82 C30,96 6,90 6,70 C6,44 42,24 50,2 Z" fill="#14110A" stroke="#F0C040" stroke-width="3.5" stroke-linejoin="miter"/></svg><svg viewBox="-8 -2 116 122" width="56" height="58" style="display: block"><path d="M50,116 C44,96 4,70 4,40 C4,20 22,8 38,14 C46,17 50,24 50,30 C50,24 54,17 62,14 C78,8 96,20 96,40 C96,70 56,96 50,116 Z" fill="#C0392B" stroke="#F0C040" stroke-width="3.5" stroke-linejoin="miter"/></svg><svg viewBox="-8 -2 116 122" width="56" height="58" style="display: block"><path d="M50,0 C58,30 78,46 92,58 C78,70 58,86 50,116 C42,86 22,70 8,58 C22,46 42,30 50,0 Z" fill="#C0392B" stroke="#F0C040" stroke-width="3.5" stroke-linejoin="miter"/></svg><svg viewBox="-8 -2 116 122" width="56" height="58" style="display: block"><path d="M50,4 C66,4 76,16 76,30 C76,38 72,44 66,50 C72,46 78,44 84,44 C98,44 106,56 106,68 C106,82 96,92 82,92 C72,92 64,88 58,80 C58,94 62,106 72,116 L28,116 C38,106 42,94 42,80 C36,88 28,92 18,92 C4,92 -6,82 -6,68 C-6,56 2,44 16,44 C22,44 28,46 34,50 C28,44 24,38 24,30 C24,16 34,4 50,4 Z" fill="#14110A" stroke="#F0C040" stroke-width="3.5" stroke-linejoin="miter"/></svg></div><h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 44px; line-height: 1.05; text-wrap: balance">Genèse du quartet</h2>
@@ -339,7 +339,8 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 <div id="contact" style="max-width: 1120px; margin: 0 auto; padding: 88px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-start">
 <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
 <div aria-hidden="true" style="display: flex; gap: 22px; align-items: center"><svg viewBox="-8 -2 116 122" width="56" height="58" style="display: block"><path d="M50,2 C58,24 94,44 94,70 C94,90 70,96 58,82 C58,96 62,106 72,116 L28,116 C38,106 42,96 42,82 C30,96 6,90 6,70 C6,44 42,24 50,2 Z" fill="#14110A" stroke="#F0C040" stroke-width="3.5" stroke-linejoin="miter"/></svg><svg viewBox="-8 -2 116 122" width="56" height="58" style="display: block"><path d="M50,116 C44,96 4,70 4,40 C4,20 22,8 38,14 C46,17 50,24 50,30 C50,24 54,17 62,14 C78,8 96,20 96,40 C96,70 56,96 50,116 Z" fill="#C0392B" stroke="#F0C040" stroke-width="3.5" stroke-linejoin="miter"/></svg><svg viewBox="-8 -2 116 122" width="56" height="58" style="display: block"><path d="M50,0 C58,30 78,46 92,58 C78,70 58,86 50,116 C42,86 22,70 8,58 C22,46 42,30 50,0 Z" fill="#C0392B" stroke="#F0C040" stroke-width="3.5" stroke-linejoin="miter"/></svg><svg viewBox="-8 -2 116 122" width="56" height="58" style="display: block"><path d="M50,4 C66,4 76,16 76,30 C76,38 72,44 66,50 C72,46 78,44 84,44 C98,44 106,56 106,68 C106,82 96,92 82,92 C72,92 64,88 58,80 C58,94 62,106 72,116 L28,116 C38,106 42,94 42,80 C36,88 28,92 18,92 C4,92 -6,82 -6,68 C-6,56 2,44 16,44 C22,44 28,46 34,50 C28,44 24,38 24,30 C24,16 34,4 50,4 Z" fill="#14110A" stroke="#F0C040" stroke-width="3.5" stroke-linejoin="miter"/></svg></div><h2 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-weight: 800; font-size: 44px; line-height: 1.05">Réservez le quartet</h2>
-<p style="margin: 0; color: #E6DDB8; max-width: 52ch">Un concert, un festival, un mariage ou une soirée privée : remplissez le formulaire et nous vous répondons rapidement.</p>
+<p style="margin: 0; color: #E6DDB8; max-width: 52ch">Un concert, un festival ou une soirée privée ?<br>Remplissez le formulaire et nous vous répondons rapidement.<br>Les prestations sont soumises à la réglementation <a href="https://www.workinginthearts.be/fr/amateur" target="_blank" rel="noopener" style="text-decoration: underline">IAA</a> (Indemnités des Artistes Amateurs).</p>
+<img src="images/stage.jpg" alt="Scène de concert : piano, contrebasse et batterie" style="display: block; width: 100%; max-width: 560px; height: auto; margin-top: 8px; border-radius: 12px; border: 1px solid rgba(240, 192, 64, 0.4); box-shadow: 0 14px 30px rgba(0, 0, 0, 0.4)">
 </div>
 <div style="flex: 1 1 320px; min-width: 0; box-sizing: border-box; padding: 28px; background: #F8F2E4; color: #1B1B1B; border-radius: 16px; box-shadow: 0 14px 30px rgba(0, 0, 0, 0.4)">
 <form action="mailto:gilles.herbillon.1979@gmail.com?subject=Demande%20de%20r%C3%A9servation%20%E2%80%93%20Gentle%20Vibe%20Quartet" method="post" enctype="text/plain" style="display: flex; flex-direction: column; gap: 18px">
@@ -413,6 +414,7 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 <div style="max-width: 1120px; margin: 0 auto; padding: 28px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; font-size: 14px; color: #E6DDB8">
 <div>© 2026 Gentle Vibe Quartet</div>
 <div aria-hidden="true" style="display: flex; gap: 14px; font-size: 20px; color: #F0C040"><span>♠</span><span>♥</span><span>♦</span><span>♣</span></div>
+<a href="repertoire.html" style="text-decoration: none">Répertoire</a>
 <a href="#accueil" style="text-decoration: none">Retour en haut</a>
 </div>
 </div>
