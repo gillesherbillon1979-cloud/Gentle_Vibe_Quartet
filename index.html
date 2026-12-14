@@ -33,8 +33,9 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 .rt>input:focus-visible+.rt-in{outline:2px solid #FFE08A;outline-offset:5px;border-radius:16px}
 .rt-f{grid-area:1/1;position:relative;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:3.4cqw;box-sizing:border-box;background:#F1ECE5;box-shadow:0 14px 28px rgba(0,0,0,.45);min-height:0;overflow:hidden}
 .rt-f::before{content:"";position:absolute;inset:2.2%;border:1px solid #B8924A;border-radius:2.4cqw;pointer-events:none;z-index:2}
-.rt-front{transform:rotateY(180deg);color:#1B1B1B;cursor:pointer;display:flex;align-items:center;padding:9cqw 8cqw}
-.rt-front p{margin:0;font-size:5.4cqw;line-height:1.5;color:#2A2A26}
+.rt-front{transform:rotateY(180deg);color:#1B1B1B;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7cqw;padding:7cqw}
+.rt-front img{display:block;width:100%;height:auto;border-radius:1.6cqw;border:1px solid #B8924A;flex:none}
+.rt-front p{margin:0;font-size:4.5cqw;line-height:1.45;color:#2A2A26}
 .rt-back{padding:3cqw;display:flex}
 .rt:hover .rt-back{box-shadow:0 0 0 3px #F0C040,0 0 20px rgba(240,192,64,.55)}
 .rt-bin{flex:1;border-radius:1.6cqw;border:1px solid #B8924A;background-color:#8E1F27;background-image:repeating-linear-gradient(45deg,rgba(241,236,229,.2) 0 2px,transparent 2px 3.4cqw),repeating-linear-gradient(-45deg,rgba(241,236,229,.2) 0 2px,transparent 2px 3.4cqw);display:flex;align-items:center;justify-content:center;padding:2cqw}
@@ -239,7 +240,7 @@ a:focus-visible{outline:2px solid #FFE08A;outline-offset:3px}
 <span style="padding: 6px 14px; border: 1.5px solid rgba(240, 192, 64, 0.4); border-radius: 999px; font-size: 14px; font-weight: 500; color: #E6DDB8">Cocktail</span>
 </div>
 <div class="rt"><input type="checkbox" id="rtcard" aria-label="Retourner la carte Répétition Test"><div class="rt-in"><div class="rt-f rt-back rt-joker" role="img" aria-label="Verso : carte Répétition Test"></div>
- <label for="rtcard" class="rt-f rt-front"><p><u>Répétition Test</u> : Pas de coup de bluff, le quartet est disposé à effectuer une courte prestation en amont de l’événement pour rencontrer l’organisateur, et valider que l'univers musical proposé correspond à ses attentes.</p></label></div></div>
+ <label for="rtcard" class="rt-f rt-front"><img src="images/trio-instruments.jpg" alt="Contrebasse, batterie et piano"><p><u>Répétition Test</u> : Pas de coup de bluff, le quartet est disposé à effectuer une courte prestation en amont de l’événement pour rencontrer l’organisateur, et valider que l'univers musical proposé correspond à ses attentes.</p></label></div></div>
 </div>
 </div>
 </div>
